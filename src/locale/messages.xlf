@@ -16,13 +16,6 @@
           <context context-type="linenumber">9</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="nav.pricing" datatype="html">
-        <source>Preise</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/data/nav-items.ts</context>
-          <context context-type="linenumber">10</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="nav.aboutUs" datatype="html">
         <source>Über Uns</source>
         <context-group purpose="location">
@@ -776,41 +769,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages/home/sections/hero/hero.html</context>
           <context context-type="linenumber">35,37</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="pricing.heading" datatype="html">
-        <source>Preise</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages/home/sections/pricing/pricing.html</context>
-          <context context-type="linenumber">4,5</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="pricing.intro" datatype="html">
-        <source> Transparenz ist uns wichtig – deshalb sehen Sie hier unsere Preise auf einen Blick. </source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages/home/sections/pricing/pricing.html</context>
-          <context context-type="linenumber">6,8</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="pricing.hourlyLabel" datatype="html">
-        <source>Stundenansatz</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages/home/sections/pricing/pricing.html</context>
-          <context context-type="linenumber">10,11</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="pricing.hourlyValue" datatype="html">
-        <source>ab CHF 200.–</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages/home/sections/pricing/pricing.html</context>
-          <context context-type="linenumber">11,12</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="pricing.vatNote" datatype="html">
-        <source>exkl. MWST.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages/home/sections/pricing/pricing.html</context>
-          <context context-type="linenumber">12,15</context>
         </context-group>
       </trans-unit>
       <trans-unit id="services.heading" datatype="html">
